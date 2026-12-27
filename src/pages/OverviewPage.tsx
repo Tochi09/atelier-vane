@@ -103,7 +103,7 @@ export function OverviewPage() {
 
               <StoneReveal immediate y={8} delay={0.55}>
                 <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[12px] text-[#5C564D] tabular-nums">
-                  <span className="font-serif italic text-[13px] text-[#1C1A17]">
+                  <span className="text-[13px] text-[#1C1A17]">
                     {HERO_IMAGE.fig} — {heroProject.title}
                   </span>
                   <span>
@@ -127,7 +127,7 @@ export function OverviewPage() {
             ].map((stat, idx) => (
               <StoneReveal key={stat.label} delay={0.08 * idx} y={12}>
                 <dt className="text-[11px] tracking-[0.06em] text-[#5C564D]">{stat.label}</dt>
-                <dd className="mt-1.5 font-serif text-[26px] text-[#1C1A17] tabular-nums">
+                <dd className="mt-1.5 font-sans text-[26px] text-[#1C1A17] tabular-nums">
                   {stat.value}
                 </dd>
               </StoneReveal>
@@ -223,7 +223,7 @@ export function OverviewPage() {
                   </PlateInspectWrapper>
                 </ArchitecturalCurtain>
                 <p className="mt-3 text-[12px] text-[#5C564D] tabular-nums flex items-center justify-between gap-4">
-                  <span className="font-serif italic text-[13px] text-[#1C1A17]">
+                  <span className="text-[13px] text-[#1C1A17]">
                     {lisbonSpread.fig} — {lisbonSpread.location}
                   </span>
                   <span>
@@ -290,10 +290,11 @@ export function OverviewPage() {
             <StoneReveal className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
               <div className="lg:col-span-4 space-y-1.5">
                 <p className="text-[12px] text-[#5C564D] tabular-nums">
-                  <span className="font-serif italic text-[13px] text-[#9E5A3C] mr-2">
+                  <span className="text-[13px] text-[#9E5A3C] mr-2">
                     {lagosSpread.fig}
                   </span>
-                  {lagosSpread.typology} · {lagosSpread.areaSqm} m² · {lagosSpread.year}
+                  {lagosSpread.typology} · {lagosSpread.city} · {lagosSpread.areaSqm} m² ·{' '}
+                  {lagosSpread.year}
                 </p>
                 <h3 className="font-serif text-[34px] md:text-[40px] leading-[1.08] text-[#1C1A17]">
                   {lagosSpread.title}
@@ -372,7 +373,7 @@ export function OverviewPage() {
                   </PlateInspectWrapper>
                 </ArchitecturalCurtain>
                 <p className="mt-3 text-[12px] text-[#5C564D] tabular-nums flex items-center justify-between gap-4">
-                  <span className="font-serif italic text-[13px] text-[#1C1A17]">
+                  <span className="text-[13px] text-[#1C1A17]">
                     {londonSpread.fig} — {londonSpread.location}
                   </span>
                   <span>

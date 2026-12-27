@@ -60,7 +60,7 @@ export function Layout({ children }: LayoutProps) {
           {/* Zone 1: Single text element wordmark */}
           <Link
             to="/"
-            className="font-serif text-[23px] md:text-[25px] font-medium tracking-[-0.015em] text-[#1C1A17] whitespace-nowrap shrink-0 hover:opacity-80 transition-opacity"
+            className="font-sans text-[23px] md:text-[25px] font-medium tracking-[-0.015em] text-[#1C1A17] whitespace-nowrap shrink-0 hover:opacity-80 transition-opacity"
           >
             Atelier Vane
           </Link>
@@ -193,7 +193,7 @@ export function Layout({ children }: LayoutProps) {
                           to={item.to}
                           end={item.end}
                           className={({ isActive }) =>
-                            `flex items-baseline gap-4 py-5 font-serif text-[32px] leading-none transition-colors ${
+                            `flex items-baseline gap-4 py-5 font-sans text-[32px] leading-none transition-colors ${
                               isActive ? 'text-[#9E5A3C]' : 'text-[#1C1A17]'
                             }`
                           }

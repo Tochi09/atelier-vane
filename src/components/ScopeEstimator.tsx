@@ -124,7 +124,7 @@ export function ScopeEstimator() {
                 </label>
                 <output
                   htmlFor="area-slider"
-                  className="font-serif text-[32px] leading-none text-[#1C1A17] tabular-nums"
+                  className="font-sans text-[32px] leading-none text-[#1C1A17] tabular-nums"
                 >
                   {areaSqm.toLocaleString('en-GB')} m²
                 </output>
@@ -213,7 +213,7 @@ export function ScopeEstimator() {
                   initial={{ y: 4 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.24, ease: EASE_ARCHITECTURAL }}
-                  className="mt-2 font-serif text-[38px] md:text-[42px] leading-none text-[#1C1A17] tabular-nums"
+                  className="mt-2 font-sans text-[38px] md:text-[42px] leading-none text-[#1C1A17] tabular-nums"
                 >
                   {estimate.totalWeeksMin}–{estimate.totalWeeksMax}
                   <span className="text-[22px] text-[#1C1A17] ml-1.5">weeks</span>
@@ -232,7 +232,7 @@ export function ScopeEstimator() {
                   initial={{ y: 4 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.24, ease: EASE_ARCHITECTURAL }}
-                  className="mt-2 font-serif text-[30px] md:text-[34px] leading-[1.15] text-[#1C1A17] tabular-nums"
+                  className="mt-2 font-sans text-[30px] md:text-[34px] leading-[1.15] text-[#1C1A17] tabular-nums"
                 >
                   {formatCurrencyGbp(estimate.feeMinGbp)} – {formatCurrencyGbp(estimate.feeMaxGbp)}
                 </motion.p>

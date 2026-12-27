@@ -109,7 +109,7 @@ export function PracticePage() {
                     {stage.weeksLabel}
                   </span>
                 </div>
-                <span className="relative z-10 font-serif text-[26px] leading-[1.12]">
+                <span className="relative z-10 font-sans text-[26px] leading-[1.12]">
                   {stage.title}
                 </span>
               </button>
@@ -272,7 +272,7 @@ export function PracticePage() {
                 </ParallaxPlate>
               </ArchitecturalCurtain>
               <figcaption className="mt-3 text-[12px] text-[#5C564D] flex items-center justify-between gap-4">
-                <span className="font-serif italic text-[13px] text-[#1C1A17]">
+                <span className="text-[13px] text-[#1C1A17]">
                   {PRINCIPAL_PORTRAIT.fig} — {PRINCIPAL_PORTRAIT.caption}
                 </span>
               </figcaption>
@@ -308,7 +308,7 @@ export function PracticePage() {
             <div>
               <HairlineRule />
               <blockquote className="py-7">
-                <p className="font-serif italic text-[24px] md:text-[28px] leading-[1.32] text-[#1C1A17]">
+                <p className="text-[24px] md:text-[28px] leading-[1.32] text-[#1C1A17]">
                   “Good rooms do not ask to be photographed first. They ask how the afternoon feels in February, and how the stone wears ten winters from now.”
                 </p>
               </blockquote>

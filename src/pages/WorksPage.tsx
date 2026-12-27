@@ -154,7 +154,7 @@ export function WorksPage() {
             exit={{ opacity: 0 }}
             className="py-24 text-center border-b border-[#DCD6CA]"
           >
-            <p className="font-serif text-[28px] text-[#1C1A17]">
+            <p className="text-[28px] text-[#1C1A17]">
               No commissions match this typology.
             </p>
             <button
@@ -229,7 +229,7 @@ export function WorksPage() {
                       </div>
 
                       <p className="text-[12px] text-[#5C564D] tabular-nums flex flex-wrap items-center gap-x-2 gap-y-1">
-                        <span className="font-serif italic text-[13px] text-[#1C1A17]">
+                        <span className="text-[13px] text-[#1C1A17]">
                           {project.fig}
                         </span>
                         <span aria-hidden="true">·</span>
@@ -292,7 +292,7 @@ export function WorksPage() {
                   >
                     <td className="py-5 pr-6">
                       <div className="flex items-baseline gap-3 transition-transform duration-200 group-hover:translate-x-1">
-                        <span className="font-serif italic text-[13px] text-[#9E5A3C] tabular-nums shrink-0">
+                        <span className="text-[13px] text-[#9E5A3C] tabular-nums shrink-0">
                           {project.fig}
                         </span>
                         <span className="font-serif text-[22px] leading-tight text-[#1C1A17] group-hover:text-[#9E5A3C] transition-colors">

@@ -49,7 +49,7 @@ export function ArchitecturalPlate({ type, className = '' }: ArchitecturalPlateP
           <text x="300" y="425" textAnchor="middle" fill="#5C564D" fontSize="10" fontFamily="Plus Jakarta Sans, sans-serif">
             14.8 m — Ground Plan · Scale 1:100
           </text>
-          <text x="96" y="54" fill="#1C1A17" fontSize="11" fontFamily="Cormorant Garamond, Georgia, serif" fontStyle="italic">
+          <text x="96" y="54" fill="#1C1A17" fontSize="11" fontFamily="Plus Jakarta Sans, sans-serif">
             Pl. 06 — Vaulted Dispensary Plan
           </text>
           {/* Minimal north arrow */}
@@ -101,7 +101,7 @@ export function ArchitecturalPlate({ type, className = '' }: ArchitecturalPlateP
           <text x="300" y="388" textAnchor="middle" fill="#5C564D" fontSize="10" fontFamily="Plus Jakarta Sans, sans-serif">
             South Courtyard Elevation — Perforated Laterite Screen
           </text>
-          <text x="78" y="96" fill="#1C1A17" fontSize="11" fontFamily="Cormorant Garamond, Georgia, serif" fontStyle="italic">
+          <text x="78" y="96" fill="#1C1A17" fontSize="11" fontFamily="Plus Jakarta Sans, sans-serif">
             Pl. 07 — Dining Pavilion Elevation
           </text>
         </svg>
@@ -126,7 +126,7 @@ export function ArchitecturalPlate({ type, className = '' }: ArchitecturalPlateP
           <text x="300" y="400" textAnchor="middle" fill="#5C564D" fontSize="10" fontFamily="Plus Jakarta Sans, sans-serif">
             Axial Enfilade Section — 18.4 m Sightline
           </text>
-          <text x="84" y="66" fill="#1C1A17" fontSize="11" fontFamily="Cormorant Garamond, Georgia, serif" fontStyle="italic">
+          <text x="84" y="66" fill="#1C1A17" fontSize="11" fontFamily="Plus Jakarta Sans, sans-serif">
             Pl. 08 — Portland Stone Portal Sequence
           </text>
         </svg>

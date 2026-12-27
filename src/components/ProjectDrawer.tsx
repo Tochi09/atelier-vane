@@ -131,7 +131,7 @@ export function ProjectDrawer({ project, onClose }: ProjectDrawerProps) {
                   priority
                 />
                 <figcaption className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[12px] text-[#5C564D] tabular-nums">
-                  <span className="font-serif italic text-[13px] text-[#1C1A17]">
+                  <span className="text-[13px] text-[#1C1A17]">
                     {project.fig} — {project.location}
                   </span>
                   <span>{project.dimensionsNote}</span>
